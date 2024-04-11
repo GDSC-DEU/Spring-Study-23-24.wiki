@@ -1,11 +1,12 @@
 # 스프링부트 스터디의 실습 위키
 
-참석자    
+## 참여자  
 
-* 김남주
-* 박소은
-* 이준혁
-* 유동근
-* 문예진
-* 임도훈
-* 김민석
+| 김남주(팀장)                                                               | 유동근                                                                        | 임도훈                                                                   | 박소은                                                                  | 김민석                                                                  | 이준혁                                                                  | 문예진                                                                  |
+| -------------------------------------------------------------------------- | ----------------------------------------------------------------------------- | ------------------------------------------------------------------------ | ----------------------------------------------------------------------- | ----------------------------------------------------------------------- | ----------------------------------------------------------------------- | ----------------------------------------------------------------------- |
+| <img src="https://avatars.githubusercontent.com/cmsong111" alt="김남주" /> | <img src="https://avatars.githubusercontent.com/dongdong8343" alt="유동근" /> | <img src="https://avatars.githubusercontent.com/Hun3431" alt="임도훈" /> | <img src="https://avatars.githubusercontent.com/Soeun0" alt="박소은" /> | <img src="https://avatars.githubusercontent.com/Soeun0" alt="김민석" /> | <img src="https://avatars.githubusercontent.com/Soeun0" alt="이준혁" /> | <img src="https://avatars.githubusercontent.com/wive10" alt="문예진" /> |
+
+
+## 스터디 내용 정리
+
+### [1주차 내용정리](https://github.com/GDSC-DEU/Spring-Study-23-24/wiki/1%EC%A3%BC%EC%B0%A8)
