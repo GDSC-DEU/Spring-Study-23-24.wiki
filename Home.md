@@ -9,4 +9,4 @@
 
 ## 스터디 내용 정리
 
-### [1주차 내용정리](https://github.com/GDSC-DEU/Spring-Study-23-24/wiki/1%EC%A3%BC%EC%B0%A8)
+### [1주차 - Spring 시작하기](https://github.com/GDSC-DEU/Spring-Study-23-24/wiki/1%EC%A3%BC%EC%B0%A8)
