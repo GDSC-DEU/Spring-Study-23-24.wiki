@@ -13,8 +13,10 @@
 
 ### 2주차 - 템플릿 엔진(Thymeleaf) 사용해보기
 
-### 3주차 - Spring Data Jpa를 사용한 DB 연동
+### 3주차 - MVC 패턴
 
-### 4주차 - Spring Security를 활용한 로그인 처리
+### 4주차 - Spring Data Jpa를 사용한 DB 연동
+
+### 5주차 - Spring Security를 활용한 로그인 처리
 
 ### 5주차 - 
